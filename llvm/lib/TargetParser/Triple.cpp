@@ -491,6 +491,9 @@ Triple::ArchType Triple::getArchTypeForLLVMName(StringRef Name) {
     .Case("loongarch64", loongarch64)
     .Case("dxil", dxil)
     .Case("xtensa", xtensa)
+
+    .Case("glacc", glacc)
+    
     .Default(UnknownArch);
 }
 

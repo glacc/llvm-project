@@ -29,6 +29,9 @@
 # Nested build directory
 /build*
 
+# Standalone installation directory
+/install
+
 #==============================================================================#
 # Explicit files to ignore (only matches one).
 #==============================================================================#

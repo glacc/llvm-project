@@ -108,7 +108,10 @@ public:
     renderscript32, // 32-bit RenderScript
     renderscript64, // 64-bit RenderScript
     ve,             // NEC SX-Aurora Vector Engine
-    LastArchType = ve
+
+    glacc,          // Glacc's custom ISA
+
+    LastArchType = glacc
   };
   enum SubArchType {
     NoSubArch,
@@ -1135,6 +1138,11 @@ public:
   /// Tests whether the target is eBPF.
   bool isBPF() const {
     return getArch() == Triple::bpfel || getArch() == Triple::bpfeb;
+  }
+
+  /// Tests whether the target is Glacc
+  bool isGlacc() const {
+    return getArch() == Triple::glacc;
   }
 
   /// Tests if the target forces 64-bit time_t on a 32-bit architecture.
